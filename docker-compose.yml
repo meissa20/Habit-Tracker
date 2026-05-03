@@ -1,0 +1,13 @@
+version: '2'
+services:
+  backend:
+    image: meissa20/backend:latest 
+    ports:
+      - "4000:4000"
+
+  frontend:
+    image: meissa20/frontend:latest
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
